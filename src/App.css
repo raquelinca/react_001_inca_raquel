@@ -7,14 +7,14 @@ body{
 }
 
 .card {
-  background-color: white;
+  background-color: rgb(203, 236, 214);
   border-radius: 8px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   padding: 16px;
   max-width: 300px;
   text-align: center;
   margin-top: 15px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 6px rgba(8, 29, 26, 0.1);
   flex: 1;
   transition: transform 0.2s, box-shadow 0.2s;
 }
